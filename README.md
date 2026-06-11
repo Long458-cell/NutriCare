@@ -12,11 +12,10 @@
 - **Quản trị**: Trang `admin` để quản lý người dùng, quản lý thực phẩm và các dữ liệu dinh dưỡng.
 
 ## 🧱 Yêu cầu hệ thống
-- **Phần mềm**: Node.js >= 18 (khuyến nghị), npm hoặc pnpm.
-- **Framework / thư viện chính**: Next.js 14+ (App Router), React 18+, TypeScript.
+- **Stack chính**: Node.js >= 18, Next.js 14+ (App Router), React 18+, TypeScript.
 - **UI / CSS**: Tailwind CSS, PostCSS, `tailwindcss-animate`, `tailwind-merge`.
-- **Supabase**: `@supabase/supabase-js`, `@supabase/ssr`.
-- **Dịch vụ**: Project Supabase (Postgres, Auth, Storage). Bạn cần tạo project Supabase để chạy local.
+- **State management**: Zustand (`zustand`).
+- **Supabase**: `@supabase/supabase-js`, `@supabase/ssr` (cần project Supabase với Postgres, Auth, Storage để chạy local).
 
 ## ⚙️ Cài đặt và chạy
 1. Sao chép repository về máy:
